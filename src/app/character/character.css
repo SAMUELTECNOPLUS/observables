@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@700&family=DM+Sans:wght@400;500&display=swap');
+
+:host {
+  font-family: 'DM Sans', sans-serif;
+}
+
+.rm-header {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 0.5px solid #e0e0e0;
+}
+
+.rm-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 5px;
+  margin-left: 500px;
+  letter-spacing: -0.3px;
+}
+
+.rm-count {
+  font-size: 13px;
+  color: #666;
+}
+
+.rm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.rm-card {
+  background: #1a1a1a;
+  border: 0.5px solid #2e2e2e;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.15s, transform 0.15s;
+  cursor: pointer;
+}
+
+.rm-card:hover {
+  border-color: #555;
+  transform: translateY(-2px);
+}
+
+.rm-img-wrap {
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #111;
+}
+
+.rm-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.rm-info {
+  padding: 10px 12px 12px;
+}
+
+.rm-name {
+  font-family: 'Syne', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rm-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.rm-species {
+  font-size: 11px;
+  color: #777;
+}
+
+.rm-badge {
+  font-size: 10px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 99px;
+}
+
+.rm-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 3rem;
+  color: #555;
+  font-size: 14px;
+}

@@ -1,0 +1,32 @@
+<div class="rm-header">
+    <h1 class="rm-title">Rick and Morty</h1>
+    <span class="rm-count">{{ listadePersonajes?.length }} personajes</span>
+</div>
+
+<div class="rm-grid">
+
+    <div *ngFor="let character of listadePersonajes; trackBy: trackById" class="rm-card">
+
+        <div class="rm-img-wrap">
+            <img [src]="character.image" [alt]="character.name" loading="lazy">
+        </div>
+
+        <div class="rm-info">
+            <p class="rm-name">{{ character.name }}</p>
+
+            <div class="rm-meta">
+                <span class="rm-species">{{ character.species }}</span>
+
+                <span class="rm-badge" [ngStyle]="getBadgeStyle(character.status)">
+                    {{ character.status }}
+                </span>
+            </div>
+        </div>
+
+    </div>
+
+    <p *ngIf="listadePersonajes.length === 0" class="rm-empty">
+        No hay personajes disponibles
+    </p>
+
+</div>
